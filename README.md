@@ -1,33 +1,32 @@
-# AI Scientist & AI Systems Architect
+# Sachin Rajan · Senior AI Engineer
 
-9+ years of engineering experience. Building intelligent systems that go beyond proof of concept, from architecture and research to implementation and production deployment.
+**Production LLM systems · Agent orchestration · Evaluation engineering · Multimedia AI · GPU inference**
 
-### Engineering Focus
+9+ years in applied AI and ML, spanning multi-site industrial vision, e-commerce search and recommendation, and commercial LLM-powered systems. I build AI systems that can be evaluated, operated, and improved—not just demonstrated.
 
-- Agentic AI and multi-agent orchestration
-- Retrieval-augmented generation and distributed vector search
-- Multimodal AI and computer vision
-- GPU inference and resource optimization
-- Workflow automation and enterprise AI integrations
-- Scalable backend architecture and MLOps
+## Selected independent engineering projects
 
-### Selected Projects
+| Project | Engineering evidence and scope |
+| --- | --- |
+| [Mission Control — runnable demo](https://github.com/insanesac/mission-control-demo) | Dependency-aware agent orchestration, bounded retries, independent QA and release evidence. The independent full system's regression suite recorded 1,277 tests with 5 skipped and zero failures. The public repository is a deterministic local demo, not that full runtime. |
+| [GradeWise — portfolio](https://ergorum.com) | Assessment evaluation experiments: 80 cases, 240 stored responses rescored offline, and seven tutor models evaluated across 16 scenarios. Includes rubric design, model comparisons and documented unmet quality gates. Independent experimental work, not a commercial deployment. |
+| [LootLoop — CPU demo](https://github.com/insanesac/lootloop-video-intelligence) | Experimental video-model cascade and comparison on 10 clips with provisional labels and GPU telemetry. The public CPU demo demonstrates motion highlights, tracked portrait crops, FFmpeg rendering and artifact verification; it is separate from the GPU experiments. |
+| [Aegis](https://github.com/insanesac/Aegis) | Deterministic scanning, diff-aware security review and human-approved remediation. Independent implementation project, not a claim of production security efficacy. |
 
-| Project | Engineering focus |
-|---|---|
-| [Mission Control](https://github.com/insanesac/mission-control-demo) | Agent orchestration, dependency management and evidence-driven QA |
-| [LootLoop](https://github.com/insanesac/lootloop-video-intelligence) | Video intelligence and intelligent reframing |
-| [Aegis](https://github.com/insanesac/Aegis) | Automated code analysis and AI-assisted remediation |
-| [ForgeCrew](https://github.com/insanesac/forgecrew) | Human-led AI software engineering |
-| [Distributed RAG Lab](https://github.com/insanesac/distributed_rag_lab) | Distributed retrieval, semantic search and document processing |
-| [ML & LLM Engineering](https://github.com/insanesac/ml_tutorial) | From-scratch ML algorithms and Transformer implementations |
+## More public engineering
 
-### Technical Stack
+- [ForgeCrew](https://github.com/insanesac/forgecrew) — human-led AI software engineering.
+- [Distributed RAG Lab](https://github.com/insanesac/distributed_rag_lab) — CPU-only distributed retrieval, independent vector databases and a visual learning playground.
+- [ML & LLM Engineering](https://github.com/insanesac/ml_tutorial) — from-scratch ML algorithms and Transformer implementations.
 
-Python · PyTorch · FastAPI · PostgreSQL · Redis · Qdrant · Docker · Kubernetes · NVIDIA CUDA · LLMs · MCP · A2A
+## Professional foundation
 
-### Currently Building
+- **Commercial AI systems:** multi-provider model routing, agent workflows, retrieval, evaluation, GPU-backed inference and release assurance.
+- **Search and recommendation:** visual embeddings, model comparisons, ranked retrieval in Elasticsearch, and incremental catalog ingestion.
+- **Industrial computer vision:** production multi-site inspection combining segmentation, OCR, image similarity and physical-to-catalog verification.
 
-AI orchestration systems, intelligent creator tools and adaptive learning platforms under [Ergorum](https://ergorum.com).
+**Technical stack:** Python · PyTorch · TensorFlow · FastAPI · PostgreSQL · Redis · Qdrant · Elasticsearch · Docker · Celery · GPU inference · CI/CD · MCP
 
-Open to challenging AI engineering opportunities, technical collaborations and consulting engagements.
+Open to senior and staff-level hands-on AI engineering roles, globally remote.
+
+[Portfolio (Ergorum)](https://ergorum.com) · [LinkedIn](https://www.linkedin.com/in/insanesac/)
